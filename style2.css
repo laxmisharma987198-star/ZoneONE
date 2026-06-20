@@ -1,0 +1,45 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+
+}
+.shape{
+    height: 200px;
+    width: 200px;
+    display: flex;
+    background-color: rgb(228, 245, 245);
+    border: 1px solid black;
+    margin-top : 10px;
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+
+}
+#circle{
+    background-color: rgb(1, 94, 94);
+    border-radius: 50%;
+}
+#diamond{
+    rotate : 45deg;
+    margin-top: 50px;
+    background-color: blue;
+}
+#diamond h1{
+    rotate: -45deg;
+}
